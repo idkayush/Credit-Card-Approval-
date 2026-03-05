@@ -1,17 +1,5 @@
 # Credit Card Approval Prediction 💳🤖
 
-![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
-![Flask](https://img.shields.io/badge/Flask-Framework-green.svg)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-ScikitLearn-orange)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![Issues](https://img.shields.io/github/issues/parshv1234/creditcardapproval)
-![Stars](https://img.shields.io/github/stars/parshv1234/creditcardapproval)
-![Forks](https://img.shields.io/github/forks/parshv1234/creditcardapproval)
-![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)
-
----
-
 ## 📑 Table of Contents
 - [Overview](#-overview)
 - [Features](#-features)
@@ -160,10 +148,9 @@ Contributions are welcome!
 - Special thanks to **SmartBridge** and **Google for Developers** for their invaluable guidance and support throughout the duration of this project.
 ---
 ## 📬 Contact
-- 👤 **Parshv Keyur Modi**
+- 👤 **Ayush Arvind**
 
-- **LinkedIn**: www.linkedin.com/in/parshv-modi
-- **Email**: parshv.modi91@gmail.com
+- **LinkedIn**: https://www.linkedin.com/in/ayusharvind2k18/
 
 ---
 
